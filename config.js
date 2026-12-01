@@ -4,7 +4,7 @@ const CONFIG = {
   email: "yourname@example.com",
   phone: "+251900000000", // used for the call link
   phoneDisplay: "+251 90 000 0000", // shown on the page
-  github: "https://github.com/yoniiyoniman1-stack/personal-portfolio",
+  github: "https://github.com/yoniiyoniman1-stack",
   instagram: "https://instagram.com/yourusername",
   linkedin: "https://linkedin.com/in/yourusername",
   // Words shown in the typing effect on the home section
@@ -16,7 +16,10 @@ const CONFIG = {
   // Links for each project. Leave "demo" empty to hide the Live demo button.
   // "source" falls back to your GitHub profile if left empty.
   projects: {
-    portfolio: { demo: "", source: "" },
+    portfolio: {
+      demo: "https://yoniiyoniman1-stack.github.io/personal-portfolio/",
+      source: "https://github.com/yoniiyoniman1-stack/personal-portfolio",
+    },
     sms: { demo: "", source: "" },
     shop: { demo: "", source: "" },
   },
