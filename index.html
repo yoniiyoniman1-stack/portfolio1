@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Yohannes - Computer Science student and aspiring full-stack developer at Jimma University."
+    />
+    <meta name="theme-color" content="#10251d" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Yohannes | Computer Science Student & Developer"
+    />
+    <meta
+      property="og:description"
+      content="Portfolio of Yohannes, a Computer Science student at Jimma University building responsive web applications."
+    />
+    <!-- After deploying, add: <meta property="og:image" content="https://YOUR-SITE/images/profile.jpg" /> -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231e8e59'/><text x='50' y='69' font-size='58' text-anchor='middle' fill='white' font-family='Georgia'>Y</text></svg>"
+    />
+    <title>Yohannes | Computer Science Student & Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="bg-aurora" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+    <canvas id="bgCanvas" aria-hidden="true"></canvas>
+    <div id="loader" aria-hidden="true">
+      <span class="loader-name">Yohannes</span><span class="loader-bar"></span>
+    </div>
+    <a class="skip-link" href="#home">Skip to content</a>
+    <div id="readingProgress"></div>
+    <header>
+      <nav class="navbar container" aria-label="Main navigation">
+        <a href="#home" class="logo">Yohannes</a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          ☀
+        </button>
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <p class="intro">Hello, I'm</p>
+            <h1>Yohannes</h1>
+            <h2>
+              <span class="sr-only"
+                >Computer Science student and web developer</span
+              ><span id="typing-role" aria-hidden="true"></span
+              ><span class="cursor" aria-hidden="true">|</span>
+            </h2>
+            <p class="description">
+              I build responsive websites and practical web applications at
+              Jimma University, Agaro Campus. I am open to internships,
+              collaborations and ideas.
+            </p>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn primary-btn">View projects</a>
+              <a href="cv.html" class="btn secondary-btn">Download CV</a>
+              <a href="#contact" class="btn secondary-btn">Contact me</a>
+            </div>
+            <div class="social-links">
+              <a data-contact="github" href="#contact">GitHub</a>
+              <a data-contact="linkedin" href="#contact">LinkedIn</a>
+              <a data-contact="instagram" href="#contact">Instagram</a>
+              <a data-contact="phone" href="#contact">Phone</a>
+              <a data-contact="email" href="#contact">Email</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img
+              src="images/profile.jpg"
+              alt="Portrait of Yohannes"
+              class="profile-img"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="about">
+        <div class="container">
+          <div class="section-heading"><h2>About</h2></div>
+          <div class="about-content">
+            <div class="about-box">
+              <h3>Who Am I?</h3>
+              <p>
+                My name is Yohannes. I am a Computer Science student at Jimma
+                University, Agaro Campus, interested in web development,
+                databases and problem-solving.
+              </p>
+              <p>
+                I enjoy programming because it lets me turn an idea into
+                something people can actually use. I like learning new
+                technologies, and I am open to ideas, collaborations and
+                learning opportunities.
+              </p>
+              <h4 class="strengths-title">Personal strengths</h4>
+              <ul class="strengths">
+                <li>Curious and quick to learn</li>
+                <li>Careful with details</li>
+                <li>Persistent when debugging</li>
+                <li>Works well in a team</li>
+              </ul>
+              <div class="hero-buttons">
+                <a href="#contact" class="btn primary-btn">Let's talk</a>
+                <a href="cv.html" class="btn secondary-btn">Download CV</a>
+              </div>
+            </div>
+            <div class="about-details">
+              <div class="detail-card">
+                <div>
+                  <h4>Education</h4>
+                  <p>Computer Science</p>
+                </div>
+              </div>
+              <div class="detail-card">
+                <div>
+                  <h4>Career Goal</h4>
+                  <p>Full-Stack Developer</p>
+                </div>
+              </div>
+              <div class="detail-card">
+                <div>
+                  <h4>Location</h4>
+                  <p>Ethiopia</p>
+                </div>
+              </div>
+              <div class="detail-card">
+                <div>
+                  <h4>Interests</h4>
+                  <p>Technology & Innovation</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills-section reveal" id="skills">
+        <div class="container">
+          <div class="section-heading"><h2>Skills & technologies</h2></div>
+
+          <div class="skill-tree">
+            <button
+              class="tree-root"
+              id="treeRoot"
+              type="button"
+              aria-label="Fold or unfold all branches"
+            >
+              Yohannes
+            </button>
+
+            <div class="tree-branches">
+              <div class="branch">
+                <button class="branch-btn" type="button" aria-expanded="true">
+                  Frontend
+                </button>
+                <div class="leaves-wrap">
+                  <ul class="leaves">
+                    <li>
+                      <button
+                        class="leaf"
+                        type="button"
+                        style="--level: 90%"
+                        data-skill="HTML"
+                        data-level="90"
+                        data-desc="Building structured, accessible and semantic web pages."
+                      >
+                        HTML
+                      </button>
+                    </li>
+                    <li>
+                      <button
+                        class="leaf"
+                        type="button"
+                        style="--level: 90%"
+                        data-skill="CSS"
+                        data-level="90"
+                        data-desc="Creating beautiful, responsive layouts with Flexbox and Grid."
+                      >
+                        CSS
+                      </button>
+                    </li>
+                    <li>
+                      <button
+                        class="leaf"
+                        type="button"
+                        style="--level: 80%"
+                        data-skill="JavaScript"
+                        data-level="80"
+                        data-desc="Making websites interactive: animations, forms and dynamic content."
+                      >
+                        JavaScript
+                      </button>
+                    </li>
+                    <li>
+                      <button
+                        class="leaf learning"
+                        type="button"
+                        style="--level: 30%"
+                        data-skill="TypeScript"
+                        data-level="30"
+                        data-desc="Learning typed JavaScript to write safer, cleaner code."
+                      >
+                        TypeScript
+                      </button>
+                    </li>
+                    <li>
+                      <button
+                        class="leaf learning"
+                        type="button"
+                        style="--level: 30%"
+                        data-skill="Tailwind CSS"
+                        data-level="30"
+                        data-desc="Styling pages quickly with utility classes. Still learning."
+                      >
+                        Tailwind CSS
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="branch">
+                <button class="branch-btn" type="button" aria-expanded="true">
+                  Programming & Data
+                </button>
+                <div class="leaves-wrap">
+                  <ul class="leaves">
+                    <li>
+                      <button
+                        class="leaf"
+                        type="button"
+                        style="--level: 70%"
+                        data-skill="C++"
+                        data-level="70"
+                        data-desc="Strong foundation in programming, algorithms and data structures."
+                      >
+                        C++
+                      </button>
+                    </li>
+                    <li>
+                      <button
+                        class="leaf"
+                        type="button"
+                        style="--level: 70%"
+                        data-skill="Java"
+                        data-level="70"
+                        data-desc="Object-oriented programming and building structured applications."
+                      >
+                        Java
+                      </button>
+                    </li>
+                    <li>
+                      <button
+                        class="leaf"
+                        type="button"
+                        style="--level: 60%"
+                        data-skill="Programming"
+                        data-level="60"
+                        data-desc="Logical thinking and problem-solving with algorithms."
+                      >
+                        Programming
+                      </button>
+                    </li>
+                    <li>
+                      <button
+                        class="leaf"
+                        type="button"
+                        style="--level: 60%"
+                        data-skill="Databases"
+                        data-level="60"
+                        data-desc="Understanding data storage, tables and database management."
+                      >
+                        Databases
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="branch">
+                <button class="branch-btn" type="button" aria-expanded="true">
+                  Full-Stack
+                </button>
+                <div class="leaves-wrap">
+                  <ul class="leaves">
+                    <li>
+                      <button
+                        class="leaf learning"
+                        type="button"
+                        style="--level: 40%"
+                        data-skill="Node.js"
+                        data-level="40"
+                        data-desc="Running JavaScript on the server and building simple back ends."
+                      >
+                        Node.js
+                      </button>
+                    </li>
+                    <li>
+                      <button
+                        class="leaf learning"
+                        type="button"
+                        style="--level: 30%"
+                        data-skill="Next.js"
+                        data-level="30"
+                        data-desc="Exploring React-based websites with routing and server rendering."
+                      >
+                        Next.js
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="branch">
+                <button class="branch-btn" type="button" aria-expanded="true">
+                  Tools
+                </button>
+                <div class="leaves-wrap">
+                  <ul class="leaves">
+                    <li>
+                      <button
+                        class="leaf"
+                        type="button"
+                        style="--level: 50%"
+                        data-skill="Git &amp; GitHub"
+                        data-level="50"
+                        data-desc="Learning version control and collaborating on projects."
+                      >
+                        Git &amp; GitHub
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <p class="tree-legend">
+              Solid outline: skills I use regularly. Dashed outline:
+              technologies I am currently learning.
+            </p>
+            <div class="skill-detail" id="skillDetail" aria-live="polite">
+              <div class="detail-text">
+                <h3 id="detailName">Select a skill</h3>
+                <p id="detailDesc">
+                  Select a skill to see details. Select a branch to fold it.
+                </p>
+              </div>
+              <div class="detail-level">
+                <strong id="detailPercent">–</strong>
+                <div class="detail-bar"><span id="detailBar"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="projects">
+        <div class="container">
+          <div class="section-heading"><h2>Projects</h2></div>
+          <div
+            class="project-filters"
+            role="group"
+            aria-label="Filter projects"
+          >
+            <button
+              class="filter-btn active"
+              type="button"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              data-filter="frontend"
+              aria-pressed="false"
+            >
+              Frontend
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              data-filter="javascript"
+              aria-pressed="false"
+            >
+              JavaScript
+            </button>
+            <button
+              class="filter-btn"
+              type="button"
+              data-filter="fullstack"
+              aria-pressed="false"
+            >
+              Full-Stack
+            </button>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card" data-category="frontend javascript">
+              <div class="project-shot">
+                <span>Project preview</span
+                ><img
+                  src="images/project-1.png"
+                  alt="Screenshot of Personal Portfolio"
+                  loading="lazy"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="project-number">Website</div>
+              <h3>Personal Portfolio</h3>
+              <p>
+                This website: my background, skills, education and projects in
+                one responsive page.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-more" hidden>
+                <p class="project-problem">
+                  <strong>Problem solved:</strong> Students need one clear place
+                  to present their skills and work to lecturers and employers.
+                </p>
+                <ul class="project-features">
+                  <li>Responsive on mobile, tablet and desktop</li>
+                  <li>Dark and light theme that remembers your choice</li>
+                  <li>Interactive skills tree and working contact form</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button class="project-btn details" type="button" data-details>
+                  View details
+                </button>
+                <a
+                  class="project-btn demo"
+                  data-project="portfolio"
+                  data-kind="demo"
+                  href="#projects"
+                  >Live demo</a
+                >
+                <a
+                  class="project-btn source"
+                  data-project="portfolio"
+                  data-kind="source"
+                  href="#projects"
+                  >Source code</a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="javascript fullstack">
+              <div class="project-shot">
+                <span>Project preview</span
+                ><img
+                  src="images/project-2.png"
+                  alt="Screenshot of Student Management System"
+                  loading="lazy"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="project-number">Web application</div>
+              <h3>Student Management System</h3>
+              <p>
+                An application to organize student records and academic
+                information.
+              </p>
+              <div class="tags">
+                <span>JavaScript</span><span>Database</span><span>HTML</span>
+              </div>
+              <div class="project-more" hidden>
+                <p class="project-problem">
+                  <strong>Problem solved:</strong> Paper lists and scattered
+                  files make student records hard to find and update.
+                </p>
+                <ul class="project-features">
+                  <li>Organizes student records in one place</li>
+                  <li>Add, search and update records</li>
+                  <li>Stores data in a database</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button class="project-btn details" type="button" data-details>
+                  View details
+                </button>
+                <a
+                  class="project-btn demo"
+                  data-project="sms"
+                  data-kind="demo"
+                  href="#projects"
+                  >Live demo</a
+                >
+                <a
+                  class="project-btn source"
+                  data-project="sms"
+                  data-kind="source"
+                  href="#projects"
+                  >Source code</a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="frontend">
+              <div class="project-shot">
+                <span>Project preview</span
+                ><img
+                  src="images/project-3.png"
+                  alt="Screenshot of Online Shopping Website"
+                  loading="lazy"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="project-number">Web concept</div>
+              <h3>Online Shopping Website</h3>
+              <p>
+                A shopping website concept where users explore products and
+                manage a cart.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-more" hidden>
+                <p class="project-problem">
+                  <strong>Problem solved:</strong> Small sellers need a simple
+                  way to show products and let customers collect items in a
+                  cart.
+                </p>
+                <ul class="project-features">
+                  <li>Browse products in a clean layout</li>
+                  <li>Add and remove items from the cart</li>
+                  <li>Responsive product pages</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button class="project-btn details" type="button" data-details>
+                  View details
+                </button>
+                <a
+                  class="project-btn demo"
+                  data-project="shop"
+                  data-kind="demo"
+                  href="#projects"
+                  >Live demo</a
+                >
+                <a
+                  class="project-btn source"
+                  data-project="shop"
+                  data-kind="source"
+                  href="#projects"
+                  >Source code</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section education-section reveal" id="education">
+        <div class="container">
+          <div class="section-heading"><h2>Education & experience</h2></div>
+          <div class="edu-grid">
+            <div class="education-card">
+              <div>
+                <span class="education-date">Current</span>
+                <h3>Bachelor of Science in Computer Science</h3>
+                <h4>Jimma University - Agaro Campus</h4>
+                <p>
+                  Studying programming, algorithms, data structures, database
+                  systems, computer networks and software development.
+                </p>
+              </div>
+            </div>
+            <div class="education-card">
+              <div>
+                <span class="education-date">Academic projects</span>
+                <h3>Hands-on work</h3>
+                <h4>Built alongside my courses</h4>
+                <p>
+                  Personal Portfolio, Student Management System and Online
+                  Shopping Website. See the Projects section for details.
+                </p>
+                <!-- Add workshops, hackathons and certificates here when you have them -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="services">
+        <div class="container">
+          <div class="section-heading"><h2>Services</h2></div>
+          <p class="section-intro">
+            Small, well-built projects I can deliver for students, clubs and
+            local businesses.
+          </p>
+          <div class="services-grid">
+            <article class="service-card">
+              <h3>Website development</h3>
+              <p>Clean, fast websites built with HTML, CSS and JavaScript.</p>
+            </article>
+            <article class="service-card">
+              <h3>Responsive web design</h3>
+              <p>Layouts that work on phones, tablets and computers.</p>
+            </article>
+            <article class="service-card">
+              <h3>Frontend development</h3>
+              <p>Interactive pages: menus, forms, filters and animations.</p>
+            </article>
+            <article class="service-card">
+              <h3>Website maintenance</h3>
+              <p>Fixing bugs and updating content on existing websites.</p>
+            </article>
+          </div>
+          <a href="#contact" class="btn primary-btn services-cta"
+            >Discuss a project</a
+          >
+        </div>
+      </section>
+
+      <section class="section reveal" id="contact">
+        <div class="container">
+          <div class="section-heading"><h2>Get in touch</h2></div>
+          <div class="contact-content">
+            <div class="contact-info">
+              <h3>Let's connect</h3>
+              <p>
+                Thank you for visiting my portfolio. I would be glad to hear
+                about internships, collaborations, or feedback on my work.
+              </p>
+              <div class="contact-item">
+                <span>Email</span
+                ><a data-contact="email" data-show href="#contact">email</a
+                ><button class="copy-btn" type="button" id="copyEmail">
+                  Copy
+                </button>
+              </div>
+              <div class="contact-item">
+                <span>Phone</span
+                ><a data-contact="phone" data-show href="#contact">phone</a>
+              </div>
+              <div class="contact-item">
+                <span>GitHub</span
+                ><a data-contact="github" data-show href="#contact">github</a>
+              </div>
+              <div class="contact-item">
+                <span>LinkedIn</span
+                ><a data-contact="linkedin" data-show href="#contact"
+                  >linkedin</a
+                >
+              </div>
+              <div class="contact-item">
+                <span>Instagram</span
+                ><a data-contact="instagram" data-show href="#contact"
+                  >instagram</a
+                >
+              </div>
+              <div class="contact-item">
+                <span>Location</span>
+                <p>Ethiopia</p>
+              </div>
+            </div>
+            <form id="contactForm" class="contact-form">
+              <label class="sr-only" for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                autocomplete="name"
+                required
+              />
+              <label class="sr-only" for="email">Your Email</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                autocomplete="email"
+                required
+              />
+              <label class="sr-only" for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                placeholder="Subject"
+                autocomplete="off"
+                required
+              />
+              <label class="sr-only" for="message">Your message</label>
+              <textarea
+                id="message"
+                placeholder="Write your message or idea..."
+                rows="5"
+                required
+              ></textarea>
+              <button type="submit" class="btn primary-btn">
+                Send Message
+              </button>
+              <p id="formMessage" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-content">
+        <div>
+          <a href="#home" class="logo">Yohannes</a>
+          <p>Computer Science student, Jimma University</p>
+        </div>
+        <ul class="footer-links" aria-label="Quick navigation">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <ul class="footer-links" aria-label="Social links">
+          <li><a data-contact="github" href="#contact">GitHub</a></li>
+          <li><a data-contact="linkedin" href="#contact">LinkedIn</a></li>
+          <li><a data-contact="instagram" href="#contact">Instagram</a></li>
+          <li><a data-contact="email" href="#contact">Email</a></li>
+        </ul>
+        <div class="footer-right">
+          <p>© <span id="year"></span> Yohannes. All rights reserved.</p>
+          <a href="#home" class="back-top">Back to top</a>
+        </div>
+      </div>
+    </footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="projectModal" class="modal">
+      <button class="modal-close" type="button" id="modalClose">Close</button>
+      <div id="modalBody"></div>
+    </dialog>
+    <button id="backToTop" aria-label="Back to top">↑</button>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

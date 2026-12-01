@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page not found | Yohannes</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="hero">
+      <div class="container hero-text">
+        <h1>404</h1>
+        <h2>Page not found</h2>
+        <p class="description">
+          The page you are looking for does not exist or has moved.
+        </p>
+        <a href="index.html" class="btn primary-btn">Back to home</a>
+      </div>
+    </main>
+    <script>
+      try {
+        if (localStorage.getItem("portfolioTheme") === "light")
+          document.body.classList.add("light-mode");
+      } catch (e) {}
+    </script>
+  </body>
+</html>

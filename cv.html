@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yohannes | CV</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        color: #10251d;
+        background: #f3f5f4;
+        line-height: 1.55;
+        margin: 0;
+      }
+      .page {
+        max-width: 800px;
+        margin: 30px auto;
+        padding: 45px;
+        background: #fff;
+        border: 1px solid #d9e0dc;
+      }
+      h1 {
+        margin: 0;
+        font-size: 34px;
+      }
+      h2 {
+        font-size: 15px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        border-bottom: 2px solid #1e8e59;
+        padding-bottom: 4px;
+        margin: 28px 0 10px;
+      }
+      .role {
+        color: #1e8e59;
+        font-weight: bold;
+        margin: 2px 0 10px;
+      }
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 20px;
+        font-size: 14px;
+      }
+      ul {
+        margin: 6px 0;
+        padding-left: 20px;
+      }
+      .tools {
+        display: flex;
+        gap: 12px;
+        max-width: 800px;
+        margin: 20px auto 0;
+        padding: 0 10px;
+      }
+      .tools a,
+      .tools button {
+        font: inherit;
+        padding: 10px 18px;
+        border-radius: 6px;
+        border: 1px solid #1e8e59;
+        background: #1e8e59;
+        color: #fff;
+        cursor: pointer;
+        text-decoration: none;
+      }
+      .tools a {
+        background: transparent;
+        color: #1e8e59;
+      }
+      @media print {
+        body {
+          background: #fff;
+        }
+        .page {
+          margin: 0;
+          border: 0;
+          padding: 0;
+        }
+        .tools {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="tools">
+      <button type="button" onclick="window.print()">
+        Print / Save as PDF
+      </button>
+      <a href="index.html">Back to portfolio</a>
+    </div>
+    <main class="page">
+      <h1>Yohannes</h1>
+      <p class="role">
+        Computer Science Student and Aspiring Full-Stack Developer
+      </p>
+      <div class="contact">
+        <span data-cv="email"></span><span data-cv="phone"></span
+        ><span data-cv="github"></span><span data-cv="linkedin"></span>
+      </div>
+
+      <h2>Profile</h2>
+      <p>
+        Computer Science student at Jimma University, Agaro Campus, building
+        responsive websites and web applications. Interested in web development,
+        databases and problem-solving, and open to internships and
+        collaborations.
+      </p>
+
+      <h2>Education</h2>
+      <p>
+        <strong>BSc in Computer Science</strong>, Jimma University, Agaro Campus
+        (current)<br />
+        Programming, algorithms, data structures, database systems, computer
+        networks, software development.
+      </p>
+
+      <h2>Skills</h2>
+      <ul>
+        <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
+        <li><strong>Programming:</strong> C++, Java</li>
+        <li><strong>Data and tools:</strong> Databases, Git and GitHub</li>
+        <li>
+          <strong>Currently learning:</strong> TypeScript, Tailwind CSS,
+          Node.js, Next.js
+        </li>
+      </ul>
+
+      <h2>Projects</h2>
+      <ul>
+        <li>
+          <strong>Personal Portfolio</strong> - responsive website with theme
+          switching, project filters and a contact form (HTML, CSS, JavaScript).
+        </li>
+        <li>
+          <strong>Student Management System</strong> - organizes student records
+          and academic information (JavaScript, Database, HTML).
+        </li>
+        <li>
+          <strong>Online Shopping Website</strong> - product browsing and
+          shopping cart concept (HTML, CSS, JavaScript).
+        </li>
+      </ul>
+    </main>
+    <script src="js/config.js"></script>
+    <script>
+      const strip = (url) => url.replace(/^https?:\/\//, "");
+      const values = {
+        email: CONFIG.email,
+        phone: CONFIG.phoneDisplay,
+        github: strip(CONFIG.github),
+        linkedin: strip(CONFIG.linkedin),
+      };
+      document
+        .querySelectorAll("[data-cv]")
+        .forEach((el) => (el.textContent = values[el.dataset.cv]));
+    </script>
+  </body>
+</html>
