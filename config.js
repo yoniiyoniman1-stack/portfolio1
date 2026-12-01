@@ -4,7 +4,7 @@ const CONFIG = {
   email: "yourname@example.com",
   phone: "+251900000000", // used for the call link
   phoneDisplay: "+251 90 000 0000", // shown on the page
-  github: "https://github.com/yourusername",
+  github: "https://github.com/yoniiyoniman1-stack/personal-portfolio",
   instagram: "https://instagram.com/yourusername",
   linkedin: "https://linkedin.com/in/yourusername",
   // Words shown in the typing effect on the home section
