@@ -1,7 +1,7 @@
 // ===== EDIT YOUR DETAILS HERE =====
 const CONFIG = {
   name: "Yohannes",
-  email: "yoniiyoniman1@gmail.com",
+  email: "johntesfu32@gmail.com",
   phone: "+251902823789", // used for the call link
   phoneDisplay: "+251 902823789", // shown on the page
   github: "https://github.com/johntesfu12",
